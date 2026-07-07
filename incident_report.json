@@ -1,0 +1,14 @@
+{
+  "total_alerts": 2062,
+  "critical_alerts": 1149,
+  "warning_alerts": 913,
+  "most_affected_service": "order-service",
+  "most_affected_service_alert_count": 589,
+  "top_trigger_metric": "error_rate",
+  "top_trigger_metric_alert_count": 707,
+  "severity_distribution": {
+    "CRITICAL": 1149,
+    "WARNING": 913
+  },
+  "recommendation": "Prioritise critical alerts first, validate recent deployments, and inspect service-specific logs for the most affected service."
+}
